@@ -1,0 +1,1 @@
+export{t as default}from"./mammoth-CAGgP1qF.js";

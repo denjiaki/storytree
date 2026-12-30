@@ -1,0 +1,390 @@
+{
+  "format": "storytree",
+  "version": 2,
+  "exportedAt": "2026-08-13T16:20:00.000Z",
+  "project": {
+    "id": "e9a2e67f-83de-4622-ae03-99de140e63ae",
+    "name": "The Lost Umbrellas",
+    "description": "The lost property office of the tramways has four hundred umbrellas. Every one of them was left behind by somebody who no longer needed it, and one of them wants to go home.",
+    "createdAt": "2026-08-13T16:20:00.000Z",
+    "updatedAt": "2026-08-13T16:20:00.000Z"
+  },
+  "categories": [],
+  "entries": [
+    {
+      "id": "39be0700-d550-4775-ab29-012afd77c850",
+      "type": "location",
+      "title": "The lost property office",
+      "summary": "In the cellar of the tram depot. It is open on Thursdays, and it is always about to rain there.",
+      "body": "",
+      "status": "canon",
+      "aliases": [],
+      "fields": {},
+      "whenLabel": "",
+      "whenOrder": null,
+      "narrativeOrder": null,
+      "createdAt": "2026-08-13T16:20:00.000Z",
+      "updatedAt": "2026-08-13T16:20:00.000Z"
+    },
+    {
+      "id": "5467a245-a649-4a79-ae92-67363ef2c244",
+      "type": "character",
+      "title": "Marit Holm",
+      "summary": "Keeps the lost property office. She can tell from an umbrella how its owner says goodbye.",
+      "body": "",
+      "status": "canon",
+      "aliases": [],
+      "fields": {
+        "motivations": "To close the book on one single thing before she retires."
+      },
+      "whenLabel": "",
+      "whenOrder": null,
+      "narrativeOrder": null,
+      "createdAt": "2026-08-13T16:20:00.000Z",
+      "updatedAt": "2026-08-13T16:20:00.000Z"
+    },
+    {
+      "id": "190d30a5-d6f0-47f4-a0cf-5bf3719caabf",
+      "type": "character",
+      "title": "Jonas",
+      "summary": "Eleven years old. He has come for a glove, and he isn’t leaving without it.",
+      "body": "",
+      "status": "canon",
+      "aliases": [],
+      "fields": {},
+      "whenLabel": "",
+      "whenOrder": null,
+      "narrativeOrder": null,
+      "createdAt": "2026-08-13T16:20:00.000Z",
+      "updatedAt": "2026-08-13T16:20:00.000Z"
+    },
+    {
+      "id": "27620f9b-f70c-46dd-aa61-7febba14b988",
+      "type": "technology",
+      "title": "The green umbrella",
+      "summary": "It opens by itself, a quarter of an hour before it rains, and always points the same way.",
+      "body": "",
+      "status": "canon",
+      "aliases": [],
+      "fields": {},
+      "whenLabel": "",
+      "whenOrder": null,
+      "narrativeOrder": null,
+      "createdAt": "2026-08-13T16:20:00.000Z",
+      "updatedAt": "2026-08-13T16:20:00.000Z"
+    },
+    {
+      "id": "1137f541-ff68-46e2-a541-36d2f82d48d1",
+      "type": "storyline",
+      "title": "The way home",
+      "summary": "One umbrella, nine stops, and everybody who gets on.",
+      "body": "",
+      "status": "canon",
+      "aliases": [],
+      "fields": {
+        "color": "#4f9b4a"
+      },
+      "whenLabel": "",
+      "whenOrder": null,
+      "narrativeOrder": null,
+      "createdAt": "2026-08-13T16:20:00.000Z",
+      "updatedAt": "2026-08-13T16:20:00.000Z"
+    },
+    {
+      "id": "a420375b-4421-4abc-a8da-6813a7d93816",
+      "type": "event",
+      "title": "An umbrella opens in the cellar",
+      "summary": "It hasn’t been touched for thirty years.",
+      "body": "",
+      "status": "canon",
+      "aliases": [],
+      "fields": {},
+      "whenLabel": "",
+      "whenOrder": null,
+      "narrativeOrder": null,
+      "createdAt": "2026-08-13T16:20:00.000Z",
+      "updatedAt": "2026-08-13T16:20:00.000Z"
+    },
+    {
+      "id": "a0619df6-dfc6-4b07-aa52-83bf0fdd8738",
+      "type": "event",
+      "title": "Jonas asks whose it is",
+      "summary": "In thirty years nobody has asked that.",
+      "body": "",
+      "status": "canon",
+      "aliases": [],
+      "fields": {},
+      "whenLabel": "",
+      "whenOrder": null,
+      "narrativeOrder": null,
+      "createdAt": "2026-08-13T16:20:00.000Z",
+      "updatedAt": "2026-08-13T16:20:00.000Z"
+    },
+    {
+      "id": "29de331a-89be-4459-a18a-6b9cce2494e7",
+      "type": "event",
+      "title": "They take it onto the number 9",
+      "summary": "It has to have a ticket of its own.",
+      "body": "",
+      "status": "canon",
+      "aliases": [],
+      "fields": {},
+      "whenLabel": "",
+      "whenOrder": null,
+      "narrativeOrder": null,
+      "createdAt": "2026-08-13T16:20:00.000Z",
+      "updatedAt": "2026-08-13T16:20:00.000Z"
+    },
+    {
+      "id": "359be047-d900-4dc9-a5cf-4c8a3178d03b",
+      "type": "event",
+      "title": "It rains on one side of the street",
+      "summary": "On the side with the green door.",
+      "body": "",
+      "status": "canon",
+      "aliases": [],
+      "fields": {},
+      "whenLabel": "",
+      "whenOrder": null,
+      "narrativeOrder": null,
+      "createdAt": "2026-08-13T16:20:00.000Z",
+      "updatedAt": "2026-08-13T16:20:00.000Z"
+    },
+    {
+      "id": "dab4450f-df67-436b-a92e-c816eee72c73",
+      "type": "event",
+      "title": "The green door opens before they ring",
+      "summary": "She says: “There you are. I only went back for the bread.”",
+      "body": "",
+      "status": "canon",
+      "aliases": [],
+      "fields": {},
+      "whenLabel": "",
+      "whenOrder": null,
+      "narrativeOrder": null,
+      "createdAt": "2026-08-13T16:20:00.000Z",
+      "updatedAt": "2026-08-13T16:20:00.000Z"
+    },
+    {
+      "id": "eb5f9438-9220-41e7-ab2f-46b685ad05b8",
+      "type": "question",
+      "title": "Did she leave it behind on purpose?",
+      "summary": "",
+      "body": "",
+      "status": "unfinished",
+      "aliases": [],
+      "fields": {},
+      "whenLabel": "",
+      "whenOrder": null,
+      "narrativeOrder": null,
+      "createdAt": "2026-08-13T16:20:00.000Z",
+      "updatedAt": "2026-08-13T16:20:00.000Z"
+    }
+  ],
+  "connections": [
+    {
+      "id": "6b2e1d99-5b4c-4ab9-a943-6c88dca5bcac",
+      "sourceId": "a420375b-4421-4abc-a8da-6813a7d93816",
+      "targetId": "a0619df6-dfc6-4b07-aa52-83bf0fdd8738",
+      "kind": "causes",
+      "label": "",
+      "status": "canon",
+      "createdAt": "2026-08-13T16:20:00.000Z",
+      "updatedAt": "2026-08-13T16:20:00.000Z"
+    },
+    {
+      "id": "0150e1f3-7d7d-4520-a3ae-5cdf9eb30935",
+      "sourceId": "a0619df6-dfc6-4b07-aa52-83bf0fdd8738",
+      "targetId": "29de331a-89be-4459-a18a-6b9cce2494e7",
+      "kind": "causes",
+      "label": "",
+      "status": "canon",
+      "createdAt": "2026-08-13T16:20:00.000Z",
+      "updatedAt": "2026-08-13T16:20:00.000Z"
+    },
+    {
+      "id": "6f3086ab-443c-4e15-aa6b-69c6ffbac043",
+      "sourceId": "29de331a-89be-4459-a18a-6b9cce2494e7",
+      "targetId": "359be047-d900-4dc9-a5cf-4c8a3178d03b",
+      "kind": "causes",
+      "label": "",
+      "status": "canon",
+      "createdAt": "2026-08-13T16:20:00.000Z",
+      "updatedAt": "2026-08-13T16:20:00.000Z"
+    },
+    {
+      "id": "a3a2678a-8fbd-411d-a4ba-23434ebfd286",
+      "sourceId": "359be047-d900-4dc9-a5cf-4c8a3178d03b",
+      "targetId": "dab4450f-df67-436b-a92e-c816eee72c73",
+      "kind": "causes",
+      "label": "",
+      "status": "canon",
+      "createdAt": "2026-08-13T16:20:00.000Z",
+      "updatedAt": "2026-08-13T16:20:00.000Z"
+    },
+    {
+      "id": "0889d9e7-97b1-4c1e-aa85-e2f8f7fa63ba",
+      "sourceId": "a420375b-4421-4abc-a8da-6813a7d93816",
+      "targetId": "1137f541-ff68-46e2-a541-36d2f82d48d1",
+      "kind": "part_of",
+      "label": "",
+      "status": "canon",
+      "createdAt": "2026-08-13T16:20:00.000Z",
+      "updatedAt": "2026-08-13T16:20:00.000Z"
+    },
+    {
+      "id": "43d43b84-f75e-464b-a082-148369381728",
+      "sourceId": "a0619df6-dfc6-4b07-aa52-83bf0fdd8738",
+      "targetId": "1137f541-ff68-46e2-a541-36d2f82d48d1",
+      "kind": "part_of",
+      "label": "",
+      "status": "canon",
+      "createdAt": "2026-08-13T16:20:00.000Z",
+      "updatedAt": "2026-08-13T16:20:00.000Z"
+    },
+    {
+      "id": "37810b6e-d8fb-4877-a72b-5515184c16f1",
+      "sourceId": "29de331a-89be-4459-a18a-6b9cce2494e7",
+      "targetId": "1137f541-ff68-46e2-a541-36d2f82d48d1",
+      "kind": "part_of",
+      "label": "",
+      "status": "canon",
+      "createdAt": "2026-08-13T16:20:00.000Z",
+      "updatedAt": "2026-08-13T16:20:00.000Z"
+    },
+    {
+      "id": "3b85537c-1d3f-4050-aff7-0266420cf218",
+      "sourceId": "359be047-d900-4dc9-a5cf-4c8a3178d03b",
+      "targetId": "1137f541-ff68-46e2-a541-36d2f82d48d1",
+      "kind": "part_of",
+      "label": "",
+      "status": "canon",
+      "createdAt": "2026-08-13T16:20:00.000Z",
+      "updatedAt": "2026-08-13T16:20:00.000Z"
+    },
+    {
+      "id": "b4dc0046-5ed8-485a-a979-5cd48aa23ff6",
+      "sourceId": "dab4450f-df67-436b-a92e-c816eee72c73",
+      "targetId": "1137f541-ff68-46e2-a541-36d2f82d48d1",
+      "kind": "part_of",
+      "label": "",
+      "status": "canon",
+      "createdAt": "2026-08-13T16:20:00.000Z",
+      "updatedAt": "2026-08-13T16:20:00.000Z"
+    },
+    {
+      "id": "08b698c4-e427-4bea-a10d-782e1f85b280",
+      "sourceId": "a420375b-4421-4abc-a8da-6813a7d93816",
+      "targetId": "39be0700-d550-4775-ab29-012afd77c850",
+      "kind": "takes_place_in",
+      "label": "",
+      "status": "canon",
+      "createdAt": "2026-08-13T16:20:00.000Z",
+      "updatedAt": "2026-08-13T16:20:00.000Z"
+    },
+    {
+      "id": "54eac88a-a24f-41c9-a6c0-c3cebdcf3391",
+      "sourceId": "a0619df6-dfc6-4b07-aa52-83bf0fdd8738",
+      "targetId": "190d30a5-d6f0-47f4-a0cf-5bf3719caabf",
+      "kind": "involves",
+      "label": "",
+      "status": "canon",
+      "createdAt": "2026-08-13T16:20:00.000Z",
+      "updatedAt": "2026-08-13T16:20:00.000Z"
+    },
+    {
+      "id": "03c31bd4-7e9f-4549-a624-8c9c838fe629",
+      "sourceId": "29de331a-89be-4459-a18a-6b9cce2494e7",
+      "targetId": "5467a245-a649-4a79-ae92-67363ef2c244",
+      "kind": "involves",
+      "label": "",
+      "status": "canon",
+      "createdAt": "2026-08-13T16:20:00.000Z",
+      "updatedAt": "2026-08-13T16:20:00.000Z"
+    },
+    {
+      "id": "3220d008-b9e4-4a65-ab8d-ef89e51c55c6",
+      "sourceId": "27620f9b-f70c-46dd-aa61-7febba14b988",
+      "targetId": "a420375b-4421-4abc-a8da-6813a7d93816",
+      "kind": "related",
+      "label": "",
+      "status": "canon",
+      "createdAt": "2026-08-13T16:20:00.000Z",
+      "updatedAt": "2026-08-13T16:20:00.000Z"
+    }
+  ],
+  "placements": [],
+  "chapters": [
+    {
+      "id": "bc57ce26-453f-45c3-a5d8-cf760278224e",
+      "title": "Thursday",
+      "position": 1,
+      "createdAt": "2026-08-13T16:20:00.000Z",
+      "updatedAt": "2026-08-13T16:20:00.000Z"
+    }
+  ],
+  "texts": [
+    {
+      "chapterId": "bc57ce26-453f-45c3-a5d8-cf760278224e",
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "There were four hundred and eleven umbrellas in the cellar, and Marit Holm knew all of them."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "She didn’t know their names. Names were on the labels, and the labels had come off in the flood. But she knew which of them had been forgotten and which had been left, and that isn’t the same thing at all."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "“I’m here about a glove,” said the boy."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "“Left or right?”"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "“It’s blue,” said the boy, who was a person of principle."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Behind her, on the third shelf, something opened with a sound like a very large bird that has changed its mind."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
